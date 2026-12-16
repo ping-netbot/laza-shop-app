@@ -1,0 +1,18 @@
+# Flutter / Dart
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.iml
+.idea/
+.vscode/
+
+# Generated localisations (run `flutter gen-l10n` or `flutter pub get`)
+lib/l10n/generated/
+
+# Android / iOS local files
+android/local.properties
+android/.gradle/
+ios/Pods/
+.DS_Store
