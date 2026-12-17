@@ -1,0 +1,48 @@
+{
+  "appTitle": "Laza Shop",
+  "appTagline": "Everything you love, in one shop.",
+  "fullName": "Full name",
+  "email": "Email",
+  "password": "Password",
+  "confirmPassword": "Confirm password",
+  "createAccount": "Create account",
+  "accountCreated": "Account created successfully",
+  "ok": "OK",
+  "cart": "Cart",
+  "cartCount": "{count, plural, =0{No items} =1{1 item} other{{count} items}}",
+  "@cartCount": {
+    "placeholders": {
+      "count": {
+        "type": "num"
+      }
+    }
+  },
+  "total": "Total",
+  "remove": "Remove",
+  "itemAddedToCart": "Item added to cart",
+  "cartEmptyTitle": "Your cart is empty",
+  "cartEmptyHint": "Browse the shop and add something you like.",
+  "cartBecameEmpty": "Your cart is now empty",
+  "continueShopping": "Continue shopping",
+  "products": "Products",
+  "productDetails": "Product details",
+  "description": "Description",
+  "addToCart": "Add to cart",
+  "retry": "Retry",
+  "errorNetwork": "Check your connection and try again.",
+  "errorTimeout": "The request timed out. Please try again.",
+  "errorServer": "Something went wrong. Please try again.",
+  "errorEmpty": "No products were returned by the shop.",
+  "cachedNotice": "Showing your saved products while offline.",
+  "toggleTheme": "Toggle light and dark mode",
+  "english": "English",
+  "arabic": "Arabic",
+  "validationNameRequired": "Enter your full name",
+  "validationNameCapital": "Start the name with a capital letter",
+  "validationEmailRequired": "Enter your email",
+  "validationEmailAt": "The email must contain @",
+  "validationPasswordRequired": "Enter your password",
+  "validationPasswordShort": "Use at least 6 characters",
+  "validationConfirmRequired": "Confirm your password",
+  "validationPasswordMismatch": "Passwords do not match"
+}
